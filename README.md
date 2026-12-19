@@ -16,10 +16,12 @@ Firefox: https://addons.mozilla.org/fi/firefox/addon/astia-digihakemisto-linkkaa
 
 ## Muutokset</h3>
 
-**v1.6:** Korjattu napin ilmestyminen Kansallisarkiston TYPERÄLLE redirect sivuille, joissa on tupla "fileId=" kenttä.
+**v1.6** - (19.12.2026): Korjattu napin ilmestyminen Kansallisarkiston TYPERÄLLE redirect sivuille, joissa on tupla "fileId=" kenttä.
 
-**v1.5:** Korjattu sivun avautuminen väärään url osoitteeseen.
+**v1.5** - (26.5.2025): Korjattu sivun avautuminen väärään url osoitteeseen.
 
-**v1.4:** Päivitetty toimimaan Astian uuden käyttöliittymän kanssa.
+**v1.4** - (30.4.2025): Päivitetty toimimaan Astian uuden käyttöliittymän kanssa.
 
-**v1.3:** Digihakemisto avautuu nyt samalle sivulle. Jos haluat linkin avautuvan uudelle välilehdelle, voit yhä tehdä niin esim. painamalla linkkiä hiiren rullalla.
+**v1.3** - (2.6.2024): Digihakemisto avautuu nyt samalle sivulle. Sivun voi avata uudelle välilehdelle painamalla linkkiä hiiren rullalla.
+
+**v1.2** - (15.5.2024): Alkuperäinen julkaisu
