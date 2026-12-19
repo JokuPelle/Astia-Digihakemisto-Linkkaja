@@ -10,7 +10,7 @@ Laajennus lisää Astian katselunäkymän "Ruudukko"-näppäimen viereen punaise
 
 ## Ladattavissa täältä!
 
-Chrome: https://chromewebstore.google.com/detail/astia-digihakemisto-linkk/gecgccjegpifagioihcnnjcldkdfhmka
+Chrome, Brave: https://chromewebstore.google.com/detail/astia-digihakemisto-linkk/gecgccjegpifagioihcnnjcldkdfhmka
 
 Firefox: https://addons.mozilla.org/fi/firefox/addon/astia-digihakemisto-linkkaaja
 
