@@ -1,8 +1,11 @@
 function createCatalogueLink() {
   console.log("Astia page was updated! Updating link!");
   const urlParams = new URLSearchParams(window.location.search);
-  const fileId = urlParams.get("fileId");
-  const aineistoId = urlParams.get("aineistoId");
+  // Astian uudelleenohjattu linkki tuottaa version linkistä, jossa on tupla "fileId=" kenttä
+  // (?fileId=&aineistoId=123&fileId=456), joten etsitään kaikki (Tunarit!)
+  const getParam = (name) => urlParams.getAll(name).find((value) => value);
+  const fileId = getParam("fileId");
+  const aineistoId = getParam("aineistoId");
   const inputValue = document.getElementById("page-number").value;
 
   if (fileId && aineistoId) {
